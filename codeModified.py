@@ -91,7 +91,7 @@ encoder.map = [
     ((KC.VOLD, KC.VOLU, KC.NO),)
 ]
 
-keyboard.modules = [midi, encoder, sliders]
+keyboard.modules = [midi, encoder,]
 
 
 keyboard.extensions = [
