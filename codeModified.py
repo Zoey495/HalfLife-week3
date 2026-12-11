@@ -52,10 +52,10 @@ keyboard.matrix = [
     # 4 physical switches
     KeysScanner(
         [
-            pin.GPI43, #TX
-            pin.GPIO44, # RX
-            pin.GPIO1,
-            pin.GPIO4,
+            pin.GPI020, #TX
+            pin.GPI021, # RX
+            pin.GPI01,
+            pin.GPI04,
             
         ],
         value_when_pressed=False,
